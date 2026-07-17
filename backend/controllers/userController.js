@@ -1,5 +1,6 @@
 const pool = require('../db');
 
+//Users crud
 const getUsers = async (req, res) => {
     try {
         const result =
