@@ -2,6 +2,7 @@ require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 
+//userRoutes
 const userRoutes = require('./routes/userRoutes');
 
 const app = express();
